@@ -1,54 +1,48 @@
-# Remotion video
+# UET Runners – edit video
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Videos for UET Runners, built with [Remotion](https://www.remotion.dev) (React).
 
-Welcome to your Remotion project!
+## Getting started
 
-## Commands
-
-**Install Dependencies**
+Requires Node.js 20.19+ (or 22.13+ / 24+).
 
 ```console
-npm i --loglevel=error
-```
-
-**Start Preview**
-
-```console
+npm i
 npm run dev
 ```
 
-**Render video**
+`npm run dev` opens Remotion Studio, where you can preview and edit the video.
+
+Before previewing, copy the media files into `public/footage/` and `public/music/` (see the README in each folder). These files are not stored in git.
+
+Render the video:
 
 ```console
 npx remotion render
 ```
 
-**Upgrade Remotion**
+Rendered videos go to `out/` (not stored in git).
 
-```console
-npx remotion upgrade
+## Folder structure
+
+```
+public/            every file the video uses (loaded with staticFile)
+  brand/           logos, watermarks          → committed
+  fonts/           fonts                      → committed
+  footage/         source videos and photos   → NOT committed
+  music/           background music           → NOT committed
+raw/               unused raw material        → NOT committed
+out/               rendered videos            → NOT committed
+src/
+  compositions/    one file per video
+  components/      reusable pieces (intro, photo, captions…)
+  data/            edit data: cut times, crop regions
+  Root.tsx         registers the compositions
+.claude/skills/    Remotion skills for Claude Code
 ```
 
-## Docs
+Convention: media file names use plain ASCII with no spaces (for example `forever-128bpm.mp3`).
 
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+## Remotion license
 
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Remotion is free for individuals and teams of up to 3 people. Larger organizations need a [company license](https://www.remotion.dev/docs/license).

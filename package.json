@@ -1,7 +1,7 @@
 {
-  "name": "reel-studio",
+  "name": "uet-runner-edit-video",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "UET Runners videos built with Remotion",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
