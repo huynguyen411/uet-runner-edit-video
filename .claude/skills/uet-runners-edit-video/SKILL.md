@@ -71,3 +71,4 @@ Vertical 1080x1920, 30 fps, H.264 + AAC. Run commands from the project root; too
 ## Delivery
 Files go to the shoot folder's `export/`, with a `-small` copy to send. Never overwrite a published export: use a new name.
 If the music's licence asks for credit, give the line to paste into the post caption.
+After exporting, run the `video-qc` skill before calling a video ready to post.
